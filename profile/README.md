@@ -41,6 +41,7 @@ You don’t need permission to join — only curiosity and respect for the visio
 
 ## How to Get Involved
 
+- Start here: introduce yourself in the Welcome Discussion https://github.com/fidonext/.github/discussions/1  
 - Join discussions and share ideas  
 - Explore open issues (technical and non-technical)  
 - Contribute code, documentation, or feedback  
